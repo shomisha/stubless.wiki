@@ -321,17 +321,17 @@ string[]
 This method can be used for setting constants that the generated class should contain. It can also be used for retrieving the constants, should no argument be provided.
 
 #### Arguments
-- $constants (`Shomisha\Stubless\Templates\Constant[]`, optional)
+- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, optional)
 
 #### Return Type
-- self|`Shomisha\Stubless\Templates\Constant[]`
+- self|`Shomisha\Stubless\Templates\ClassConstant[]`
 
 
 ## `addConstant($constant)`
 Adds a constant to the array of constants the generated class should contain.
 
 #### Arguments
-- $constant (`Shomisha\Stubless\Templates\Constant`, required)
+- $constant (`Shomisha\Stubless\Templates\ClassConstant`, required)
 
 #### Return Type
 self
@@ -351,7 +351,7 @@ self
 Overrides all the constants the generated class should contain.
 
 #### Arguments
-- $constants (`Shomisha\Stubless\Templates\Constant[]`, required)
+- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, required)
 
 #### Return Type
 self
@@ -364,7 +364,7 @@ Return all the constants the generated class will contain.
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\Constant[]`
+`Shomisha\Stubless\Templates\ClassConstant[]`
 
 
 
