@@ -3,7 +3,7 @@
 The `ClassConstant` template is used for representing constants that belong to a class.
 
 ## `public static function name($name)`
-This method is used for creating an instance of the `UseStatement` Template and giving it a name. It is used as a named constructor.
+This method is used for creating an instance of the `Constant` Template and giving it a name. It is used as a named constructor.
 
 #### Arguments
 - $name (string, required)
@@ -13,7 +13,7 @@ This method is used for creating an instance of the `UseStatement` Template and 
 
 
 ## `setName($name)`
-Sets the name the generated class should have.
+Sets the name the generated constant should have.
 
 #### Arguments
 - $name (string, required)
@@ -23,7 +23,7 @@ self
 
 
 ## `getName()`
-Returns the name the generated use statement should have.
+Returns the name the generated constant should have.
 
 #### Arguments
 None
