@@ -35,7 +35,7 @@ string
 ***
 
 
-### `makePublic()`
+## `makePublic()`
 Makes the class property to be generated have a `public` access modifier.
 
 #### Arguments
@@ -45,7 +45,7 @@ None
 self
 
 
-### `isPublic()`
+## `isPublic()`
 Returns true if the class property to be generated is `public`, false if it is not.
 
 #### Arguments
@@ -55,7 +55,7 @@ None
 bool
 
 
-### `makeProtected()`
+## `makeProtected()`
 Makes the class property to be generated have a `protected` access modifier.
 
 #### Arguments
@@ -65,7 +65,7 @@ None
 self
 
 
-### `isProtected()`
+## `isProtected()`
 Returns true if the class property to be generated is `protected`, false if it is not.
 
 #### Arguments
@@ -75,7 +75,7 @@ None
 bool
 
 
-### `makePrivate()`
+## `makePrivate()`
 Makes the class property to be generated have a `private` access modifier.
 
 #### Arguments
@@ -85,7 +85,7 @@ None
 self
 
 
-### `isPrivate()`
+## `isPrivate()`
 Returns true if the class property to be generated is `private`, false if it is not.
 
 #### Arguments
@@ -95,7 +95,7 @@ None
 bool
 
 
-### `setAccess($access)`
+## `setAccess($access)`
 Sets the access modifier on the class property go be generated.
 
 #### Arguments
@@ -105,7 +105,7 @@ Sets the access modifier on the class property go be generated.
 self
 
 
-### `getAccess()`
+## `getAccess()`
 Returns the access modifier set on the class property to be generated.
 
 #### Arguments
@@ -118,7 +118,7 @@ None
 ***
 
 
-### `type($type)`
+## `type($type)`
 This method can be used for setting a type to the class property to be generated. It can also be used for retrieving the property type, if no argument is passed.
 
 #### Arguments
@@ -128,7 +128,7 @@ This method can be used for setting a type to the class property to be generated
 self|string
 
 
-### `setType($type)`
+## `setType($type)`
 Set the type of the class property to be generated.
 
 #### Arguments
@@ -138,7 +138,7 @@ Set the type of the class property to be generated.
 self
 
 
-### `getType()`
+## `getType()`
 Return the type of the class property to be generated.
 
 #### Arguments
@@ -151,7 +151,7 @@ string|null
 ***
 
 
-### `value($value)`
+## `value($value)`
 This method can be used for setting value to the property to be generated. It can also be used for retrieving the value of the property to be generated, if no argument is provided.
 
 #### Arguments
@@ -161,7 +161,7 @@ This method can be used for setting value to the property to be generated. It ca
 self|mixed
 
 
-### `setValue($value)`
+## `setValue($value)`
 This method sets a value to the property to be generated.
 
 #### Arguments
@@ -171,7 +171,7 @@ This method sets a value to the property to be generated.
 self
 
 
-### `getValue()`
+## `getValue()`
 This method retrieves the generated property should hold.
 
 #### Arguments
