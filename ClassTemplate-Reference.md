@@ -1,19 +1,19 @@
-# `Shomisha\Stubless\Templates\ClassTemplate`
+# `Shomisha\Stubless\Templates\ClassMethod`
 
-At the core of the package is the `ClassTemplate` Template which is used for generating classes. All other Templates are, to a certain extent, created merely to support generating classes.
+The `ClassMethod` template is used for representing methods of a class.
 
 ## `public static function name($name)`
-This method is used for creating an instance of a `ClassTemplate` and giving it a name. It is used as a named constructor.
+This method is used for creating an instance of the `ClassMethod` Template and giving it a name. It is used as a named constructor.
 
 #### Arguments
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\ClassTemplate`
+`Shomisha\Stubless\Templates\ClassMethod
 
 
 ## `setName($name)`
-Sets the name the generated class should have.
+Sets the name the generated method should have.
 
 #### Arguments
 - $name (string, required)
@@ -23,7 +23,7 @@ self
 
 
 ## `getName()`
-Returns the name the generated class should have.
+Returns the name the generated method method should have.
 
 #### Arguments
 None
@@ -35,94 +35,8 @@ string
 ***
 
 
-## `hasNamespace()`
-Returns `true` if the generated class will belong to a namespace, and `false` otherwise.
-
-#### Arguments
-None
-
-#### Return Type
-bool
-
-
-## `setNamespace($namespace)`
-Sets a namespace to the class to be generated.
-
-#### Arguments
-- $namespace (string, required)
-
-#### Return Type
-self
-
-
-## `getNamespace()`
-Returns the namespace the generated class will belong to, or null.
-
-#### Arguments
-None
-
-#### Return Type
-string|null
-
-
-***
-
-
-## `imports($imports)`
-This method can be used for setting the imports the generated file containing the class should have. It can also be used for retrieving the imports the class template contains.
-
-#### Arguments
-- $imports (`Shomisha\Stubless\Templates\UseStatement[]`, optional)
-
-#### Return Type
-self|`Shomisha\Stubless\Templates\UseStatement[]`
-
-
-## `addImport($import)`
-Adds an import to the array of imports the generated class should contain.
-
-#### Arguments
-- $import (`Shomisha\Stubless\Templates\UseStatement`, required)
-
-#### Return Type
-self
-
-
-## `removeImport($importName)`
-Removes an import from the array of import statements the generated class should contain.
-
-#### Arguments
-- $importName (string, required)
-
-#### Return Type
-self
-
-
-## `withImports($imports)`
-Overrides all the existing imports on the class to be generated.
-
-#### Arguments
-- $imports (`Shomisha\Stubless\Templates\UseStatement[]`, required)
-
-#### Return Type
-self
-
-
-## `getImports()`
-Returns all the imports the generated class will contain.
-
-#### Arguments
-None
-
-#### Return Type
-`Shomisha\Stubless\Templates\UseStatement[]`
-
-
-***
-
-
 ## `abstract($abstract)`
-This method can be used for making the generated class abstract or not. It can also be used for checking whether the generated class should be abstract, if no argument is provided.
+This method can be used for making the generated method abstract or not. It can also be used for checking whether the generated method should be abstract, if no argument is provided.
 
 #### Arguments
 - $abstract (bool, optional)
@@ -132,7 +46,7 @@ self|bool
 
 
 ## `makeAbstract($abstract)`
-Makes the class abstract or not, depending on the given argument.
+Makes the method abstract or not, depending on the given argument.
 
 #### Arguments
 - $abstract (bool, required, default: `true`)
@@ -142,7 +56,7 @@ self
 
 
 ## `isAbstract()`
-Checks whether the generated class should be abstract or not.
+Checks whether the generated method should be abstract or not.
 
 #### Arguments
 None
@@ -153,7 +67,7 @@ bool
 
 
 ## `final($final)`
-This method can be used for making the generated class final or not. It can also be used for checking whether the generated class should be final, if no argument is given.
+This method can be used for making the generated method final or not. It can also be used for checking whether the generated method should be final, if no argument is given.
 
 #### Arguments
 - $final (bool, optional)
@@ -163,7 +77,7 @@ self|bool
 
 
 ## `makeFinal($final)`
-Make the class final or not, depending on the given argument.
+Make the method final or not, depending on the given argument.
 
 #### Arguments
 - $final (bool, required, default: `true`)
@@ -173,7 +87,7 @@ self
 
 
 ## `isFinal()`
-Checks whether the generated class should be final or not.
+Checks whether the generated method should be final or not.
 
 #### Arguments
 None
@@ -185,297 +99,157 @@ bool
 ***
 
 
-## `public function extends($extends = null)`
-This method can be used for setting the parent to the class, or for retrieving the parent when no argument is provided.
-
-#### Arguments
-- $extends (string|`Shomisha\Stubless\Utilities\Importable`, optional)
-
-#### Return type
-self|string|null
-
-
-## `public function setExtends($extends)`
-Set a parent that the generated class should extend.
-
-#### Arguments
-- $extends (string|\Shomisha\Stubless\Utilities\Importable, required)
-
-#### Return type
-self
-
-
-## `public function getExtends()`
-Returns the parent class of the generated class.
+## `makePublic()`
+Makes the class method to be generated have a `public` access modifier.
 
 #### Arguments
 None
 
-#### Return type
+#### Return Type
+self
+
+
+## `isPublic()`
+Returns true if the class method to be generated is `public`, false if it is not.
+
+#### Arguments
+None
+
+#### Return Type
+bool
+
+
+## `makeProtected()`
+Makes the class method to be generated have a `protected` access modifier.
+
+#### Arguments
+None
+
+#### Return Type
+self
+
+
+## `isProtected()`
+Returns true if the class method to be generated is `protected`, false if it is not.
+
+#### Arguments
+None
+
+#### Return Type
+bool
+
+
+## `makePrivate()`
+Makes the class method to be generated have a `private` access modifier.
+
+#### Arguments
+None
+
+#### Return Type
+self
+
+
+## `isPrivate()`
+Returns true if the class method to be generated is `private`, false if it is not.
+
+#### Arguments
+None
+
+#### Return Type
+bool
+
+
+## `setAccess($access)`
+Sets the access modifier on the class method go be generated.
+
+#### Arguments
+- $access (`Shomisha\Stubless\Enums\ClassAccess`, required)
+
+#### Return Type
+self
+
+
+## `getAccess()`
+Returns the access modifier set on the class method to be generated.
+
+#### Arguments
+None
+
+#### Return Type
+`Shomisha\Stubless\Enums\ClassAccess`
+
+
+***
+
+
+## `arguments($arguments)`
+This method can be used to set the arguments the generated method would accept. It can also be used to retrieve the generated method arguments, if no argument to this method was provided.
+
+#### Arguments
+- $arguments (`Shomisha\Stubless\Templates\Argument[]`, optional)
+
+#### Return Type
+self|`Shomisha\Stubless\Templates\Argument[]`
+
+
+## `addArgument($argument)`
+Adds an argument to the array of arguments the generated method should accept.
+
+#### Arguments
+- $argument (`Shomisha\Stubless\Templates\Argument`, required)
+
+#### Return Type
+self
+
+
+## `withArguments($arguments)`
+Overrides the array of arguments the generated method should accept. This does not affect the existing imports on the method.
+
+#### Arguments
+- $arguments (`Shomisha\Stubless\Templates\Argument[]`, required)
+
+#### Return Type
+self
+
+
+## `getArguments()`
+Retrieves the array of arguments the generated method should accept.
+
+#### Arguments
+None
+
+#### Return Type
+`Shomisha\Stubless\Templates\Argument[]`
+
+
+***
+
+
+## `return($returnType)`
+This method can be used for setting a return type to the class method to be generated. It can also be used for retrieving the method return type, if no argument is passed.
+
+#### Arguments
+- $returnType (string|`Shomisha\Stubless\Utilities\Importable`, optional)
+
+#### Return Type
+self|string
+
+
+## `setReturnType($returnType)`
+Set the return type of the class method to be generated.
+
+#### Arguments
+- $returnType (string|`Shomisha\Stubless\Utilities\Importable`, required)
+
+#### Return Type
+self
+
+
+## `getReturnType()`
+Return the return type of the class method to be generated.
+
+#### Arguments
+None
+
+#### Return Type
 string|null
-
-
-***
-
-
-## `public function implements($interfaces)`
-This method can be used for setting the interfaces the generated class should extend, or retrieving them should no argument be provided.
-
-#### Arguments
-- $interfaces (string[]|`Shomisha\Stubless\Utilities\Importable[]`, optional)
-
-#### Return type
-self|string[]
-
-
-## `addInterface($interface)`
-Adds an interface to the array of interfaces the generated class should implement.
-
-#### Arguments
-- $interface (string|`Shomisha\Stubless\Utilities\Importable`, $required)
-
-#### Return Type
-self
-
-
-## `removeInterface($interfaceName)`
-Removes an interface from the array of interfaces the generated class implements. The argument passed in should be the name of the interface.
-
-#### Arguments
-- $interfaceName (string, required)
-
-#### Return Type
-- self
-
-
-## `withInterfaces($interfaces)`
-Overrides all the set interfaces on the generated class. All the new ones will be implemented, all the old ones will not. Does not remove any of the old imports.
-
-#### Arguments
-- $interfaces (string[], required)
-
-#### Return Type
-self
-
-## `getInterfaces()`
-Returns the array of interfaces that the generated class will implement.
-
-#### Arguments
-None
-
-#### Return Type
-- string[] 
-
-
-***
-
-
-## `uses($traits)`
-This method can be used for setting the traits the generated class should use, or retrieving them should no argument be provided.
-
-
-#### Arguments
-- $traits (string[]|`Shomisha\Stubless\Utilities\Importable[]`, optional)
-
-#### Return Type
-- self|string[]
-
-
-## `addTrait($trait)`
-Adds a trait to the array of traits the generated template should use.
-
-#### Arguments
-- $trait (string|`Shomisha\Stubless\Utilities\Importable`, required)
-
-#### Return Type
-self
-
-
-## `removeTrait($traitName)`
-Remove a trait from the array of traits the generated class should use. Expects the trait name as an argument.
-
-#### Arguments
-- $traitName (string, required)
-
-#### Return Type
-self
-
-
-## `withTraits($traits)`
-Overrides all the traits already given to the class template. Does not remove any existing imports.
-
-#### Arguments
-- $traits (string[]|`Shomisha\Stubless\Utilities\Importable[]`, required)
-
-#### Return Type
-self
-
-
-## `getTraits()`
-Returns all the traits the generated class is going to use.
-
-#### Arguments
-None
-
-#### Return Type
-string[]
-
-
-***
-
-
-## `constants($constants)`
-This method can be used for setting constants that the generated class should contain. It can also be used for retrieving the constants, should no argument be provided.
-
-#### Arguments
-- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, optional)
-
-#### Return Type
-- self|`Shomisha\Stubless\Templates\ClassConstant[]`
-
-
-## `addConstant($constant)`
-Adds a constant to the array of constants the generated class should contain.
-
-#### Arguments
-- $constant (`Shomisha\Stubless\Templates\ClassConstant`, required)
-
-#### Return Type
-self
-
-
-## `removeConstant($constantName)`
-Remove a constant from the array of constants the generated class should contain. This method expects the constant name as an argument.
-
-#### Arguments
-- $constantName (string, required)
-
-#### Return Type
-self
-
-
-## `withConstants($constants)`
-Overrides all the constants the generated class should contain.
-
-#### Arguments
-- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, required)
-
-#### Return Type
-self
-
-
-## `getConstants()`
-Return all the constants the generated class will contain.
-
-#### Arguments
-None
-
-#### Return Type
-`Shomisha\Stubless\Templates\ClassConstant[]`
-
-
-***
-
-
-## `properties($properties)`
-This method can be used for setting properties that the generated class should contain. It can also be used for retrieving the properties, should no argument be provided.
-
-#### Arguments
-- $properties (`Shomisha\Stubless\Templates\ClassProperty[]`, optional)
-
-#### Return Type
-self|`Shomisha\Stubless\Templates\ClassProperty[]`
-
-
-## `addProperty($property)`
-Adds a property to the array of properties the generated class should contain.
-
-#### Arguments
-- $property (`Shomisha\Stubless\Templates\ClassProperty`, required)
-
-#### Return Type
-self
-
-
-## `removeProperty($propertyName)`
-Removes a property from the array of properties the generated class should contain. Expects the name of the property as an argument.
-
-#### Arguments
-- $propertyName (string, required)
-
-#### Return Type
-self
-
-
-## `withProperties($properties)`
-Overrides all the properties the generated class should contain. This does not affect the existing import statements on the class in any way.
-
-#### Arguments
-- $properties (`Shomisha\Stubless\Templates\ClassProperty[]`, required)
-
-#### Return Type
-self
-
-
-## `getProperties()`
-Returns all the properties that the generated class should contain.
-
-#### Arguments
-None
-
-#### Return Type
-`Shomisha\Stubless\Templates\ClassProperty[]`
-
-
-***
-
-
-## `methods($methods)`
-This method can be used for setting methods that the generated class should contain. It can also be used for retrieving the methods, should no argument be provided.
-
-#### Arguments
-- $methods (`Shomisha\Stubless\Templates\ClassMethod[]`, optional)
-
-
-#### Return Type
-self|`Shomisha\Stubless\Templates\ClassMethod[]`
-
-
-## `addMethod($method)`
-Adds a method to the array of methods the generated class should contain.
-
-#### Arguments
-- $method (`Shomisha\Stubless\Templates\ClassMethod`, required)
-
-#### Return Type
-self
-
-
-## `removeMethod($methodName)`
-Removes a method from the array of methods the generated class should contain. Expects the name of the method as an argument.
-
-#### Arguments
-- $methodName (string, required)
-
-#### Return Type
-self
-
-
-## `withMethods($methods)`
-Overrides the methods that the generated class should contain. This does not affect the existing import statements on the class template in any way.
-
-#### Arguments
-- $methods (`Shomisha\Stubless\Templates\ClassMethod[]`, required)
-
-#### Return Type
-self
-
-
-## `getMethods()`
-Returns all the methods the generated class should contain.
-
-#### Arguments
-None
-
-#### Return Type
-`Shomisha\Stubless\Templates\ClassMethod[]`
