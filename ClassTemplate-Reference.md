@@ -12,16 +12,6 @@ This method is used for creating an instance of a `ClassTemplate` and giving it 
 `Shomisha\Stubless\Templates\ClassTemplate`
 
 
-## `getName()`
-Returns the name the generated class should have.
-
-#### Arguments
-None
-
-#### Return Type
-string
-
-
 ## `setName($name)`
 Sets the name the generated class should have.
 
@@ -32,6 +22,17 @@ Sets the name the generated class should have.
 self
 
 
+## `getName()`
+Returns the name the generated class should have.
+
+#### Arguments
+None
+
+#### Return Type
+string
+
+
+***
 
 
 ## `hasNamespace()`
@@ -44,16 +45,6 @@ None
 bool
 
 
-## `getNamespace()`
-Returns the namespace the generated class will belong to, or null.
-
-#### Arguments
-None
-
-#### Return Type
-string|null
-
-
 ## `setNamespace($namespace)`
 Sets a namespace to the class to be generated.
 
@@ -64,6 +55,17 @@ Sets a namespace to the class to be generated.
 self
 
 
+## `getNamespace()`
+Returns the namespace the generated class will belong to, or null.
+
+#### Arguments
+None
+
+#### Return Type
+string|null
+
+
+***
 
 
 ## `imports($imports)`
@@ -116,6 +118,7 @@ None
 `Shomisha\Stubless\Templates\UseStatement[]`
 
 
+***
 
 
 ## `abstract($abstract)`
@@ -179,6 +182,7 @@ None
 bool
 
 
+***
 
 
 ## `public function extends($extends = null)`
@@ -191,16 +195,6 @@ This method can be used for setting the parent to the class, or for retrieving t
 self|string|null
 
 
-## `public function getExtends()`
-Returns the parent class of the generated class.
-
-#### Arguments
-None
-
-#### Return type
-string|null
-
-
 ## `public function setExtends($extends)`
 Set a parent that the generated class should extend.
 
@@ -211,6 +205,17 @@ Set a parent that the generated class should extend.
 self
 
 
+## `public function getExtends()`
+Returns the parent class of the generated class.
+
+#### Arguments
+None
+
+#### Return type
+string|null
+
+
+***
 
 
 ## `public function implements($interfaces)`
@@ -262,6 +267,7 @@ None
 - string[] 
 
 
+***
 
 
 ## `uses($traits)`
@@ -315,6 +321,7 @@ None
 string[]
 
 
+***
 
 
 ## `constants($constants)`
@@ -367,6 +374,7 @@ None
 `Shomisha\Stubless\Templates\ClassConstant[]`
 
 
+***
 
 
 ## `properties($properties)`
@@ -419,6 +427,7 @@ None
 `Shomisha\Stubless\Templates\ClassProperty[]`
 
 
+***
 
 
 ## `methods($methods)`
