@@ -3,18 +3,17 @@
 The `Constant` template is used for representing constants. Note that this class cannot be used for representing constants that belong to a class.
 
 ## `public static function name($name)`
-This method is used for creating an instance of the `UseStatement` Template and giving it a name. It is used as a named constructor.
-In this case, the name is the class being imported.
+This method is used for creating an instance of the `Constant` Template and giving it a name. It is used as a named constructor.
 
 #### Arguments
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\UseStatement`
+`Shomisha\Stubless\Templates\Constant`
 
 
 ## `setName($name)`
-Sets the name the generated class should have. In this case, the name is the class being imported.
+Sets the name the generated constant should have.
 
 #### Arguments
 - $name (string, required)
@@ -24,7 +23,7 @@ self
 
 
 ## `getName()`
-Returns the name the generated use statement should have. In this case, the name is the class being imported.
+Returns the name the generated constant should have.
 
 #### Arguments
 None
