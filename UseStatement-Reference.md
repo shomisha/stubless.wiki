@@ -36,7 +36,7 @@ string
 ***
 
 
-### `setAs($as)`
+## `setAs($as)`
 Sets the alias that should be used for importing the class.
 
 #### Arguments
@@ -46,7 +46,7 @@ Sets the alias that should be used for importing the class.
 self
 
 
-### `getAs()`
+## `getAs()`
 Returns the alias the class should be imported with.
 
 #### Arguments
