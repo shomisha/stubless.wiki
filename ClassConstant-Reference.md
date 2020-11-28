@@ -9,7 +9,7 @@ This method is used for creating an instance of the `Constant` Template and givi
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\UseStatement`
+`Shomisha\Stubless\Templates\ClassConstant`
 
 
 ## `setName($name)`
