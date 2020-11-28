@@ -182,6 +182,92 @@ None
 ***
 
 
+## `static($isStatic)`
+This method can be used for making the class method to be generated static or not. It can also be used for checking whether the method is static, provided no argument is passed to it.
+
+#### Arguments
+- $isStatic (bool, optional)
+
+#### Return Type
+self|bool
+
+
+## `makeStatic($isStatic)`
+This method can make the method static or not, depending on the argument passed in.
+
+#### Arguments
+- $isStatic (bool, required, default: `true`)
+
+#### Return Type
+- self
+
+
+## `isStatic()`
+This method returns `true` if the method is static, `false` if it is not.
+
+#### Arguments
+None
+
+#### Return Type
+bool
+
+
+***
+
+
+## `arguments($arguments)`
+This method can be used for setting the arguments the generated method will accept. It can also be used for retrieving the arguments the generated method will accept, provided no arguments are passed into the called method.
+
+#### Arguments
+- $arguments (`Shomisha\Stubless\Templates\Argument[]`, optional)
+
+#### Return Type
+self|`Shomisha\Stubless\Templates\Argument[]`
+
+
+## `addArgument($argument)`
+This method can be used for adding an argument to the array of arguments the generated method should accept.
+
+#### Arguments
+- $argument (`Shomisha\Stubless\Templates\Argument`, required)
+
+#### Return Type
+self
+
+
+## `removeArgument($argumentName)`
+This method can be used for removing an argument by its name from the array of arguments the generated method should accept.
+
+#### Arguments
+- $argumentName (string, required)
+
+#### Return Type
+self
+
+
+## `withArguments($arguments)`
+This method can be used for overriding any arguments already set on the method to be generated. This method does not affect the import statements already set on the method in any case.
+
+#### Arguments
+- $arguments (`Shomisha\Stubless\Templates\Argument[]`, required)
+
+#### Return Type
+self
+
+
+## `getArguments()`
+This method can be used for retrieving the array of arguments the generated method should accept.
+
+#### Arguments
+None
+
+#### Return Type
+`Shomisha\Stubless\Templates\Argument[]`
+
+
+***
+
+
 ## `return($returnType)`
 This method can be used for setting a return type to the class method to be generated. It can also be used for retrieving the method return type, if no argument is passed.
 
