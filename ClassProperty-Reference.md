@@ -35,6 +35,39 @@ string
 ***
 
 
+## `static($isStatic)`
+This method can be used for making the class property to be generated static or not. It can also be used for checking whether the property is static, provided no argument is passed to it.
+
+#### Arguments
+- $isStatic (bool, optional)
+
+#### Return Type
+self|bool
+
+
+## `makeStatic($isStatic)`
+This method can make the property static or not, depending on the argument passed in.
+
+#### Arguments
+- $isStatic (bool, required, default: `true`)
+
+#### Return Type
+- self
+
+
+## `isStatic()`
+This method returns `true` if the property is static, `false` if it is not.
+
+#### Arguments
+None
+
+#### Return Type
+bool
+
+
+***
+
+
 ## `makePublic()`
 Makes the class property to be generated have a `public` access modifier.
 
