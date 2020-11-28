@@ -35,7 +35,7 @@ string
 ***
 
 
-### `value($value)`
+## `value($value)`
 This method can be used for setting value to the constant to be generated. It can also be used for retrieving the value of the constant to be generated, if no argument is provided.
 
 #### Arguments
