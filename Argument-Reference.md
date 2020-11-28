@@ -36,7 +36,7 @@ string
 ***
 
 
-### `type($type)`
+## `type($type)`
 This method can be used for setting a type to the argument to be generated. It can also be used for retrieving the property type, if no argument is passed.
 
 #### Arguments
@@ -46,7 +46,7 @@ This method can be used for setting a type to the argument to be generated. It c
 self|string
 
 
-### `setType($type)`
+## `setType($type)`
 Set the type of the argument to be generated.
 
 #### Arguments
@@ -56,7 +56,7 @@ Set the type of the argument to be generated.
 self
 
 
-### `getType()`
+## `getType()`
 Return the type of the argument to be generated.
 
 #### Arguments
@@ -69,7 +69,7 @@ string|null
 <!--- *** --->
 
 
-<!--- ### `value($value)` --->
+<!--- ## `value($value)` --->
 <!--- This method can be used for setting value to the property to be generated. It can also be used for retrieving the value of the property to be generated, if no argument is provided. --->
 
 <!--- #### Arguments --->
@@ -79,7 +79,7 @@ string|null
 <!--- self|mixed --->
 
 
-<!--- ### `setValue($value)` --->
+<!--- ## `setValue($value)` --->
 <!--- This method sets a value to the property to be generated. --->
 
 <!--- #### Arguments --->
@@ -89,7 +89,7 @@ string|null
 <!--- self --->
 
 
-<!--- ### `getValue()` --->
+<!--- ## `getValue()` --->
 <!--- This method retrieves the generated property should hold. --->
 
 <!--- #### Arguments --->
