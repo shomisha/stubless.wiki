@@ -66,34 +66,34 @@ None
 string|null
 
 
-<!--- *** --->
+***
 
 
-<!--- ## `value($value)` --->
-<!--- This method can be used for setting value to the property to be generated. It can also be used for retrieving the value of the property to be generated, if no argument is provided. --->
+## `value($value)`
+This method can be used for setting value to the argument to be generated. It can also be used for retrieving the value of the argument to be generated, if no argument is provided to the method.
 
-<!--- #### Arguments --->
-<!--- - $value (mixed, optional) --->
+#### Arguments
+- $value (mixed, optional)
 
-<!--- #### Return Type --->
-<!--- self|mixed --->
-
-
-<!--- ## `setValue($value)` --->
-<!--- This method sets a value to the property to be generated. --->
-
-<!--- #### Arguments --->
-<!--- - $value (mixed, required) --->
-
-<!--- #### Return Type --->
-<!--- self --->
+#### Return Type
+self|mixed
 
 
-<!--- ## `getValue()` --->
-<!--- This method retrieves the generated property should hold. --->
+## `setValue($value)`
+This method sets a value to the argument to be generated.
 
-<!--- #### Arguments --->
-<!--- None --->
+#### Arguments
+- $value (mixed, required)
 
-<!--- #### Return Type --->
-<!--- mixed --->
+#### Return Type
+self
+
+
+## `getValue()`
+This method retrieves the value the generated argument should hold.
+
+#### Arguments
+None
+
+#### Return Type
+mixed
