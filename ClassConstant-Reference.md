@@ -35,7 +35,7 @@ string
 ***
 
 
-### `value($value)`
+## `value($value)`
 This method can be used for setting value to the constant to be generated. It can also be used for retrieving the value of the constant to be generated, if no argument is provided.
 
 #### Arguments
@@ -45,7 +45,7 @@ This method can be used for setting value to the constant to be generated. It ca
 self|mixed
 
 
-### `setValue($value)`
+## `setValue($value)`
 This method sets a value to the constant to be generated.
 
 #### Arguments
@@ -55,7 +55,7 @@ This method sets a value to the constant to be generated.
 self
 
 
-### `getValue()`
+## `getValue()`
 This method retrieves the generated constant should hold.
 
 #### Arguments
@@ -68,7 +68,7 @@ mixed
 ***
 
 
-### `makePublic()`
+## `makePublic()`
 Makes the class constant to be generated have a `public` access modifier.
 
 #### Arguments
@@ -78,7 +78,7 @@ None
 self
 
 
-### `isPublic()`
+## `isPublic()`
 Returns true if the class constant to be generated is `public`, false if it is not.
 
 #### Arguments
@@ -88,7 +88,7 @@ None
 bool
 
 
-### `makeProtected()`
+## `makeProtected()`
 Makes the class constant to be generated have a `protected` access modifier.
 
 #### Arguments
@@ -98,7 +98,7 @@ None
 self
 
 
-### `isProtected()`
+## `isProtected()`
 Returns true if the class constant to be generated is `protected`, false if it is not.
 
 #### Arguments
@@ -108,7 +108,7 @@ None
 bool
 
 
-### `makePrivate()`
+## `makePrivate()`
 Makes the class constant to be generated have a `private` access modifier.
 
 #### Arguments
@@ -118,7 +118,7 @@ None
 self
 
 
-### `isPrivate()`
+## `isPrivate()`
 Returns true if the class constant to be generated is `private`, false if it is not.
 
 #### Arguments
@@ -128,7 +128,7 @@ None
 bool
 
 
-### `setAccess($access)`
+## `setAccess($access)`
 Sets the access modifier on the class constant go be generated.
 
 #### Arguments
@@ -138,7 +138,7 @@ Sets the access modifier on the class constant go be generated.
 self
 
 
-### `getAccess()`
+## `getAccess()`
 Returns the access modifier set on the class constant to be generated.
 
 #### Arguments
