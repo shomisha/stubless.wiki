@@ -296,3 +296,47 @@ None
 
 #### Return Type
 string|null
+
+
+***
+
+
+## `body($body)`
+This method can be used for setting the body to the class method to be generated. It can also be used for retrieving the method body, if no argument is passed.
+
+#### Arguments
+- $body (`Shomisha\Stubless\Blocks\Block`, optional)
+
+#### Return Type
+self|`Shomisha\Stubless\Blocks\Block`|null
+
+
+## `setBody($body)`
+Sets the body on the class method to be generated.
+
+
+#### Arguments
+- $body (`Shomisha\Stubless\Blocks\Block`, required)
+
+#### Return Type
+self
+
+
+## `getBody()`
+Returns the body from the class method to be generated.
+
+#### Arguments
+none
+
+#### Return Type
+`Shomisha\Stubless\Blocks\Block`|null
+
+
+## `hasBody()`
+Returns `true` if the class method to be generated has a body set, returns `false` otherwise.
+
+#### Arguments
+none
+
+#### Return Type
+bool
