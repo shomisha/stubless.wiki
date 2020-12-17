@@ -1,12 +1,12 @@
 # Abstraction
 
-As you probably already know, Stubless is composed of Template classes. Each of these Templates can be converted into a string, or used as a composite part of another Template (i.e. a class method Template is a composite part of a class Template). With this architecture in mind, it is logical that all of the Templates extend a single, abstract Template class. That abstract Template class is [`Shomisha\Stubless\Templates\Template`](https://github.com/shomisha/stubless/blob/develop/src/Templates/Template.php).
+As you probably already know, Stubless is composed of Template classes. Each of these Templates can be converted into a string, or used as a composite part of another Template (i.e. a class method Template is a composite part of a class Template). With this architecture in mind, it is logical that all of the Templates extend a single, abstract class. That abstract Template class is [`Shomisha\Stubless\Abstractions\DeclarativeCode`](https://github.com/shomisha/stubless/blob/develop/src/Templates/Template.php). This class was called `Template` however due to a better class inheritance tree, it was renamed to `DeclarativeCode` at one point.
 
 All of the templates can be converted to a string within a PHP script, or saved to a file on the filesystem. At the moment of writing, this can be performed with all Templates, which can produce illegal PHP code at times (i.e. printing a class method outside of a class). Stubless does no checking for any kinds of errors (syntax nor logical), it merely prints the code the user tells it to, and it's up to you to ensure the printed code is valid.
 
 A crucial aspect of Stubless is that it offers a readable, fluent syntax that is easy to remember and doesn't require you to check the docs every two minutes when using it. In order to achieve such an effect, it contains a standardized API. Namely, all of the composite parts of a Template can be added to the Template or read from it using fluent getters and setters that all use the same naming convention. 
 
-This document contains an abstraction of the syntax and nomenclature used throughout the whole package. Don't worry if this document is a bit of a handful, all of the actual methods are documented each in its own page as well.
+This document contains an abstraction of the syntax and nomenclature used throughout the whole Template system. Don't worry if this document is a bit of a handful, all of the actual methods are documented each on its own page as well.
 
 ## Abstraction of methods
 
