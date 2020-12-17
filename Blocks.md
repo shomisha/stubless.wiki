@@ -53,9 +53,9 @@ return redirect()->route('users.index');
 ```
 
 As you can see, the complete snippet is generated using a single Block instance, however that block contains three other `ImperativeCode` instances as its elements:
-1) `Shomisha\Stubless\ImperativeCode\AssignBlock`
-2) `Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`
-3) `Shomisha\Stubless\ImperativeCode\ReturnBlock`
+1) [`Shomisha\Stubless\ImperativeCode\AssignBlock`](https://github.com/shomisha/stubless/wiki/AssignBlock-Reference)
+2) [`Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`](https://github.com/shomisha/stubless/wiki/InvokeMethodBlock-Reference)
+3) [`Shomisha\Stubless\ImperativeCode\ReturnBlock`](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
 
 This all might sound like too much, but if this is your first time reading the docs there's probably a lot about Stubless you still haven't seen. Stick with me, go through the docs and you'll get the hang of how to use Stubless in no time.
 
