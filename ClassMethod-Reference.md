@@ -305,10 +305,10 @@ string|null
 This method can be used for setting the body to the class method to be generated. It can also be used for retrieving the method body, if no argument is passed.
 
 #### Arguments
-- $body (`Shomisha\Stubless\Blocks\Block`, optional)
+- $body (`Shomisha\Stubless\ImperativeCode\Block`, optional)
 
 #### Return Type
-self|`Shomisha\Stubless\Blocks\Block`|null
+self|`Shomisha\Stubless\ImperativeCode\Block`|null
 
 
 ## `setBody($body)`
@@ -316,7 +316,7 @@ Sets the body on the class method to be generated.
 
 
 #### Arguments
-- $body (`Shomisha\Stubless\Blocks\Block`, required)
+- $body (`Shomisha\Stubless\ImperativeCode\Block`, required)
 
 #### Return Type
 self
@@ -329,7 +329,7 @@ Returns the body from the class method to be generated.
 none
 
 #### Return Type
-`Shomisha\Stubless\Blocks\Block`|null
+`Shomisha\Stubless\ImperativeCode\Block`|null
 
 
 ## `hasBody()`
