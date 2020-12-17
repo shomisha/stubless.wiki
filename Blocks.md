@@ -216,7 +216,7 @@ Well now that you know you need to fill a Block with `ImperativeCode`, how do yo
 ```php
 echo Block::assign(Variable::name('test', Value::integer(5))->print()); // generates "<?php $test = 5;"
 ```
-- [`Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`](https://github.com/shomisha/stubless/wiki/InvokeMethod-Reference)
+- [`Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`](https://github.com/shomisha/stubless/wiki/InvokeMethodBlock-Reference)
 ```php
 echo Block::invokeMethod(Reference::this(), 'setActive', [true])->print(); // generates "<?php $this->setActive(true);"
 ```
