@@ -28,7 +28,6 @@ Block|Description|Reference
 ---|---|---
 `Block`|This class is used for generating code blocks with multiple lines of code. It is the core of the declarative code part of Stubless, and also the class used fore specifying class method/function bodies.|[Reference](https://github.com/shomisha/stubless/wiki/Block-Reference)
 `AssignBlock`|This class is used for generating PHP code that assigns a value to a variable or a class or object property.|[Reference](https://github.com/shomisha/stubless/wiki/AssignBlock-Reference)
-`ChainedMethodBlock`|This class is used for generating PHP code that contains method calls chained onto other method calls.|[Reference](https://github.com/shomisha/stubless/wiki/ChainedMethodBlock-Reference)
 `InstantiateBlock`|This class is used for generating PHP code that contains instantiating a class.|[Reference](https://github.com/shomisha/stubless/wiki/InstantiateBlock-Reference)
 `InvokeFunctionBlock`|This class is used for generating PHP code that contains a function invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeFunction-Reference)
 `InvokeMethodBlock`|This class is used for generating PHP code that contains an object method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeMethodBlock-Reference)
