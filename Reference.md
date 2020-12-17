@@ -2,7 +2,7 @@
 
 This document provides a high-level description of all available Templates, as well as links to their respective reference pages where you can read about all of the available methods they each expose.
 
-To gain an in-depth inside into the Templates, Blocks and supporting classes and the methods they provide. Please refer to dedicated reference pages for more details.
+To gain an in-depth inside into the Templates, Blocks and supporting classes and the methods they provide please refer to dedicated reference pages for more details.
 
 # Template reference
 
