@@ -2,12 +2,12 @@
 
 **DISCLAIMER:** This document is a work in progress. It may also link to some documents that are not yet created.
 
-Blocks are used for specifying imperative code to be generated. What this means is that Blocks are basically used for specifying function/method bodies and other parts of PHP source code that are not class and function definitions. A piece of PHP source code that contains multiple lines can be mapped to a single instance of `Shomisha\Stubless\Blocks\Block`, which whould in turn contain multiple instances of the same class that serve as subblocks, each presenting a more granular part of that piece of PHP code.
+Blocks are used for specifying imperative code to be generated. What this means is that Blocks are basically used for specifying function/method bodies and other parts of PHP source code that are not class and function definitions. A piece of PHP source code that contains multiple lines can be mapped to a single instance of `Shomisha\Stubless\ImperativeCode\Block`, which would in turn contain multiple instances of the `Shomisha\Stubless\Abstracitons\ImperativeCode` that serve as code pieces, each presenting a more granular part of that block of PHP code.
 
 Consider this example:
 
 ```php
-use Shomisha\Stubless\Blocks\Block;
+use Shomisha\Stubless\ImperativeCode\Block;
 use Shomisha\Stubless\References\ClassReference;
 use Shomisha\Stubless\References\Variable;
 use Shomisha\Stubless\Utilities\Importable;
@@ -52,10 +52,10 @@ $user->forceFill(['first_name' => 'Misa', 'last_name' => 'Kovic', 'github_url' =
 return redirect()->route('users.index');
 ```
 
-As you can see, the complete snippet is generated using a single Block instance, however that block contains three other blocks as its subblocks:
-1) `Shomisha\Stubless\Blocks\AssignBlock`
-2) `Shomisha\Stubless\Blocks\InvokeMethodBlock`
-3) `Shomisha\Stubless\Blocks\ReturnBlock`
+As you can see, the complete snippet is generated using a single Block instance, however that block contains three other `ImperativeCode` instances as its elements:
+1) `Shomisha\Stubless\ImperativeCode\AssignBlock`
+2) `Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`
+3) `Shomisha\Stubless\ImperativeCode\ReturnBlock`
 
 This all might sound like too much, but if this is your first time reading the docs there's probably a lot about Stubless you still haven't seen. Stick with me, go through the docs and you'll get the hang of how to use Stubless in no time.
 
@@ -70,14 +70,14 @@ There are two ways of using blocks:
 
 ## 1. Using blocks as function/method bodies
 
-The `Shomisha\Stubless\Templates\ClassMethod` Template can contain an instance of the `Shomisha\Stubless\Blocks\Block` instance to be used as the method body. Check [the reference doc](https://github.com/shomisha/stubless/wiki/ClassMethod-Reference) to see how you can pass a Block to a ClassMethod and use it as the method's body. Additionally, check out the example below.
+The `Shomisha\Stubless\Templates\ClassMethod` Template can contain an instance of the `Shomisha\Stubless\ImperativeCode\Block` instance to be used as the method body. Check [the reference doc](https://github.com/shomisha/stubless/wiki/ClassMethod-Reference) to see how you can pass a Block to a ClassMethod and use it as the method's body. Additionally, check out the example below.
 
 ```php
 <?php
 
 require_once 'vendor/autoload.php';
 
-use Shomisha\Stubless\Blocks\Block;
+use Shomisha\Stubless\ImperativeCode\Block;
 use Shomisha\Stubless\References\Reference;
 use Shomisha\Stubless\References\Variable;
 use Shomisha\Stubless\Templates\Argument;
@@ -101,15 +101,15 @@ $methodBody = Block::fromArray([
 
 $userProperties = ['first_name', 'last_name', 'email', 'birth_date', 'birth_city'];
 foreach ($userProperties as $property) {
-	$methodBody->addBlock(Block::assign(
+	$methodBody->addCode(Block::assign(
 		Reference::objectProperty($userVar, $property),
 		Block::invokeMethod($requestVar, 'input', [$property])
 	));
 }
 
-$methodBody->addBlock(Block::invokeMethod($userVar, 'save'));
+$methodBody->addCode(Block::invokeMethod($userVar, 'save'));
 
-$methodBody->addBlock(Block::return(
+$methodBody->addCode(Block::return(
 	Block::invokeFunction('redirect')->chain('route', ['admin.users.index'])->chain('with', ['success', 'User successfully created.'])
 ));
 
@@ -157,7 +157,7 @@ Check it out:
 
 require_once 'vendor/autoload.php';
 
-use Shomisha\Stubless\Blocks\Block;
+use Shomisha\Stubless\ImperativeCode\Block;
 use Shomisha\Stubless\References\Variable;
 use Shomisha\Stubless\Utilities\Importable;
 
@@ -184,7 +184,7 @@ $block = Block::fromArray([
 	),
 ]);
 
-$block->addBlock(Block::invokeMethod(
+$block->addCode(Block::invokeMethod(
 	$userVar,
 	'notifyAccountCreated'
 ));
@@ -208,26 +208,26 @@ $user->notifyAccountCreated();
 
 ## Preparing the Block
 
-As stated earlier, a Block consists of subblocks. In other words, in order to print a Block you need to fill it with other Blocks. This can be done using a named constructor and setters on the Block instance you are constructing, but you should check the [Block reference doc](https://github.com/shomisha/stubless/wiki/Block-Reference) for a more detailed explanation of those methods.
+As stated earlier, a Block consists of an array of `ImperativeCode` instances. In other words, in order to print a Block you need to fill it with other Blocks. This can be done using a named constructor and setters on the Block instance you are constructing, but you should check the [Block reference doc](https://github.com/shomisha/stubless/wiki/Block-Reference) for a more detailed explanation of those methods.
 
-Well now that you know you need to fill a Block with subblocks, how do you create subblocks? There are multiple types of Blocks that all inherit the `Shomisha\Stubless\Blocks\Block` class and all of them can be used as subblocks within a parent block. Here are some examples (hint: all the examples are linked to their respective reference docs):
+Well now that you know you need to fill a Block with `ImperativeCode`, how do you create those instances? There are multiple types of Code that all inherit the `Shomisha\Stubless\Abstractions\ImperativeCode` class and all of them can be used as Code instances within a parent block. Here are some examples (hint: all the examples are linked to their respective reference docs):
 
-- [`Shomisha\Stubless\Blocks\AssignBlock`](https://github.com/shomisha/stubless/wiki/AssignBlock-Reference)
+- [`Shomisha\Stubless\ImperativeCode\AssignBlock`](https://github.com/shomisha/stubless/wiki/AssignBlock-Reference)
 ```php
-echo Block::assign(Variable::name('test', Value::integer(5))->print(); // generates "<?php $test = 5;"
+echo Block::assign(Variable::name('test', Value::integer(5))->print()); // generates "<?php $test = 5;"
 ```
-- [`Shomisha\Stubless\Blocks\InvokeMethodBlock`](https://github.com/shomisha/stubless/wiki/InvokeMethod-Reference)
+- [`Shomisha\Stubless\ImperativeCode\InvokeMethodBlock`](https://github.com/shomisha/stubless/wiki/InvokeMethod-Reference)
 ```php
 echo Block::invokeMethod(Reference::this(), 'setActive', [true])->print(); // generates "<?php $this->setActive(true);"
 ```
-- [`Shomisha\Stubless\Blocks\ReturnBlock`](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
+- [`Shomisha\Stubless\ImperativeCode\ReturnBlock`](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
 ```php
 echo Block::return(Value::boolean(true))->print(); // generates "<?php return true;"
 ```
 
-There are a few more types of Blocks than the ones listed, and there will be a lot more in the future. You can see all of the available Block types in the [main reference doc](https://github.com/shomisha/stubless/wiki/Reference).
+There are a few more types of Code instances than the ones listed, and there will be a lot more in the future. You can see all of the available Code types in the [main reference doc](https://github.com/shomisha/stubless/wiki/Reference).
 
-In addition to Blocks, you may make use of other classes that represent pieces of the PHP source code such as:
+In addition to Code, you may make use of other classes that represent pieces of the PHP source code such as:
 - [`Shomisha\Stubless\Values\Value`](https://github.com/shomisha/stubless/wiki/Value-Reference)
 ```php
 echo Value::array([1, 2, 3])->print(); // generates "<?php [1, 2, 3];"
@@ -237,4 +237,4 @@ echo Value::array([1, 2, 3])->print(); // generates "<?php [1, 2, 3];"
 echo Reference::staticProperty('SomeClass', 'someProperty')->print(); // generates "<?php SomeClass::$someProperty;"
 ```
 
-These classes are used for letting Stubless know you need to print a PHP readable array notation, or that you need to print a reference to an object property, or that you need to print `$this` in the code you're accessing, etc. Again, all of the examples are linked to their respective reference docs, so be sure to check those out too, and you can get an overview of all of the available supporting classes in the [main reference doc](https://github.com/shomisha/stubless/wiki/Reference).
+These classes are used for letting Stubless know you need to print a PHP readable array notation, or that you need to print a reference to an object property, or that you need to print `$this` in the code you're generating, etc. Again, all the examples are linked to their respective reference docs, so be sure to check those out too, and you can get an overview of all the available supporting classes in the [main reference doc](https://github.com/shomisha/stubless/wiki/Reference).
