@@ -1,5 +1,7 @@
 # Reference
 
+**DISCLAIMER:** This document is a work in progress and may contain links to some documents that are not yet created.
+
 This document provides a high-level description of all available Templates, as well as links to their respective reference pages where you can read about all of the available methods they each expose.
 
 To gain an in-depth inside into the Templates, Blocks and supporting classes and the methods they provide please refer to dedicated reference pages for more details.
@@ -18,10 +20,17 @@ Template|Description|Reference
 `Constant`|This Template is used for representing root constants and their values.|[Reference](https://github.com/shomisha/stubless/wiki/Constant-Reference)
 
 
-# Block reference
+# Imperative code reference
 
 All of the Block classes are stored in the `Shomisha\Stubless\ImperativeCode` namespace.
 
 Block|Description|Reference
 ---|---|---
-`Block`|This Block is used for presenting code blocks with multiple lines of code. It is the core of the declarative code part of Stubless, and also the class used fore specifying class method/function bodies.|[Reference](https://github.com/shomisha/stubless/wiki/Block-Reference)
+`Block`|This class is used for generating code blocks with multiple lines of code. It is the core of the declarative code part of Stubless, and also the class used fore specifying class method/function bodies.|[Reference](https://github.com/shomisha/stubless/wiki/Block-Reference)
+`AssignBlock`|This class is used for generating PHP code that assigns a value to a variable or a class or object property.|[Reference](https://github.com/shomisha/stubless/wiki/AssignBlock-Reference)
+`ChainedMethodBlock`|This class is used for generating PHP code that contains method calls chained onto other method calls.|[Reference](https://github.com/shomisha/stubless/wiki/ChainedMethodBlock-Reference)
+`InstantiateBlock`|This class is used for generating PHP code that contains instantiating a class.|[Reference](https://github.com/shomisha/stubless/wiki/InstantiateBlock-Reference)
+`InvokeFunctionBlock`|This class is used for generating PHP code that contains a function invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeFunction-Reference)
+`InvokeMethodBlock`|This class is used for generating PHP code that contains an object method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeMethodBlock-Reference)
+`InvokeStaticMethodBlock`|This class is used for generating PHP code that contains a class static method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeStaticMethodBlock-Reference)
+`ReturnBlock`|This class is used for generating PHP code that is used to return a value from a function/method.|[Reference](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
