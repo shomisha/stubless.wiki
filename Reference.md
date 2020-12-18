@@ -8,7 +8,7 @@ To gain an in-depth inside into the Templates, Blocks and supporting classes and
 
 # Template reference
 
-All of the Template classes are stored in the `Shomisha\Stubless\DeclarativeCode` namespace.
+All of the Template classes are located in the `Shomisha\Stubless\DeclarativeCode` namespace.
 
 Template|Description|Reference
 ---|---|---
@@ -22,7 +22,7 @@ Template|Description|Reference
 
 # Imperative code reference
 
-All of the Block classes are stored in the `Shomisha\Stubless\ImperativeCode` namespace.
+All of the Block classes are located in the `Shomisha\Stubless\ImperativeCode` namespace.
 
 Block|Description|Reference
 ---|---|---
@@ -47,3 +47,11 @@ Class|Description|Reference
 `ClassReference`|This class is used for generating PHP code that contains a class references (`ClassName::class`)|[Reference](https://github.com/shomisha/stubless/wiki/ClassReference-Reference)
 `StaticReference`|This class is used for generating PHP code that contains the `static` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/StaticReference-Reference)
 `SelfReference`|This class is used for generating PHP code that contains the `self` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/SelfReference-Reference)
+
+# Value reference
+
+All of the `Value` classes are located in the `Shomisha\Stubless\Values` namespace.
+
+Class|Description|Reference
+---|---|---
+`Value`|This class is an abstraction used for classes that generate primary PHP values (integers, floats, strings, booleans and arrays).|[Reference](https://github.com/shomisha/stubless/wiki/Value-Reference)
