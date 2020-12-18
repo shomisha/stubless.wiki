@@ -39,6 +39,7 @@ Block|Description|Reference
 
 Class|Description|Reference
 ---|---|---
+`Reference`|This class is an abstraction used for classes that generate PHP code that contains a variable/class/property reference.|[Reference](https://github.com/shomisha/stubless/wiki/Reference-Reference)
 `Variable`|This class is used for generating PHP code that contains a variable reference.|[Reference](https://github.com/shomisha/stubless/wiki/Variable-Reference)
 `This`|This class is used for generating PHP code that contains the `$this` reserved variable.|[Reference](https://github.com/shomisha/stubless/wiki/This-Reference)
 `ObjectProperty`|This class is used for generating PHP code that contains an object property reference.|[Reference](https://github.com/shomisha/stubless/wiki/ObjectProperty-Reference)
