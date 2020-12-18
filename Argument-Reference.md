@@ -1,4 +1,4 @@
-# `Shomisha\Stubless\Templates\Argument`
+# `Shomisha\Stubless\DeclarativeCode\Argument`
 
 The `Argument` template is used for arguments that can be passed to class methods.
 
@@ -10,7 +10,7 @@ In this case, this is the name of the variable the argument will get passed as.
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\Argument`
+`Shomisha\Stubless\DeclarativeCode\Argument`
 
 
 ## `setName($name)`
