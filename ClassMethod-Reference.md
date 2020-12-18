@@ -1,4 +1,4 @@
-# `Shomisha\Stubless\Templates\ClassMethod`
+# `Shomisha\Stubless\DeclarativeCode\ClassMethod`
 
 The `ClassMethod` template is used for representing methods of a class.
 
@@ -9,7 +9,7 @@ This method is used for creating an instance of the `ClassMethod` Template and g
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\ClassMethod
+`Shomisha\Stubless\DeclarativeCode\ClassMethod`
 
 
 ## `setName($name)`
@@ -219,17 +219,17 @@ bool
 This method can be used for setting the arguments the generated method will accept. It can also be used for retrieving the arguments the generated method will accept, provided no arguments are passed into the called method.
 
 #### Arguments
-- $arguments (`Shomisha\Stubless\Templates\Argument[]`, optional)
+- $arguments (`Shomisha\Stubless\DeclarativeCode\Argument[]`, optional)
 
 #### Return Type
-self|`Shomisha\Stubless\Templates\Argument[]`
+self|`Shomisha\Stubless\DeclarativeCode\Argument[]`
 
 
 ## `addArgument($argument)`
 This method can be used for adding an argument to the array of arguments the generated method should accept.
 
 #### Arguments
-- $argument (`Shomisha\Stubless\Templates\Argument`, required)
+- $argument (`Shomisha\Stubless\DeclarativeCode\Argument`, required)
 
 #### Return Type
 self
@@ -249,7 +249,7 @@ self
 This method can be used for overriding any arguments already set on the method to be generated. This method does not affect the import statements already set on the method in any case.
 
 #### Arguments
-- $arguments (`Shomisha\Stubless\Templates\Argument[]`, required)
+- $arguments (`Shomisha\Stubless\DeclarativeCode\Argument[]`, required)
 
 #### Return Type
 self
@@ -262,7 +262,7 @@ This method can be used for retrieving the array of arguments the generated meth
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\Argument[]`
+`Shomisha\Stubless\DeclarativeCode\Argument[]`
 
 
 ***
