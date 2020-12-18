@@ -1,4 +1,4 @@
-# `Shomisha\Stubless\Templates\Constant`
+# `Shomisha\Stubless\DeclarativeCode\Constant`
 
 The `Constant` template is used for representing constants. Note that this class cannot be used for representing constants that belong to a class.
 
@@ -9,7 +9,7 @@ This method is used for creating an instance of the `Constant` Template and givi
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\Constant`
+`Shomisha\Stubless\DeclarativeCode\Constant`
 
 
 ## `setName($name)`
