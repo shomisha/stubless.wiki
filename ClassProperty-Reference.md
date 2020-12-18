@@ -1,4 +1,4 @@
-# `Shomisha\Stubless\Templates\ClassProperty`
+# `Shomisha\Stubless\DeclarativeCode\ClassProperty`
 
 The `ClassProperty` template is used for representing properties of a class.
 
@@ -9,7 +9,7 @@ This method is used for creating an instance of the `ClassProperty` Template and
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\ClassProperty`
+`Shomisha\Stubless\DeclarativeCode\ClassProperty`
 
 
 ## `setName($name)`
