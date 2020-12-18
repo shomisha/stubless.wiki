@@ -33,3 +33,16 @@ Block|Description|Reference
 `InvokeMethodBlock`|This class is used for generating PHP code that contains an object method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeMethodBlock-Reference)
 `InvokeStaticMethodBlock`|This class is used for generating PHP code that contains a class static method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeStaticMethodBlock-Reference)
 `ReturnBlock`|This class is used for generating PHP code that is used to return a value from a function/method.|[Reference](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
+
+
+# `Shomisha\Stubless\References\Reference` reference
+
+Class|Description|Reference
+---|---|---
+`Variable`|This class is used for generating PHP code that contains a variable reference.|[Reference](https://github.com/shomisha/stubless/wiki/Variable-Reference)
+`This`|This class is used for generating PHP code that contains the `$this` reserved variable.|[Reference](https://github.com/shomisha/stubless/wiki/This-Reference)
+`ObjectProperty`|This class is used for generating PHP code that contains an object property reference.|[Reference](https://github.com/shomisha/stubless/wiki/ObjectProperty-Reference)
+`StaticProperty`|This class is used for generating PHP code that contains an class's static property reference.|[Reference](https://github.com/shomisha/stubless/wiki/StaticProperty-Reference)
+`ClassReference`|This class is used for generating PHP code that contains a class references (`ClassName::class`)|[Reference](https://github.com/shomisha/stubless/wiki/ClassReference-Reference)
+`StaticReference`|This class is used for generating PHP code that contains the `static` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/StaticReference-Reference)
+`SelfReference`|This class is used for generating PHP code that contains the `self` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/SelfReference-Reference)
