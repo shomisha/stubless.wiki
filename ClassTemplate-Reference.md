@@ -1,4 +1,4 @@
-# `Shomisha\Stubless\Templates\ClassTemplate`
+# `Shomisha\Stubless\DeclarativeCode\ClassTemplate`
 
 At the core of the package is the `ClassTemplate` Template which is used for generating classes. All other Templates are, to a certain extent, created merely to support generating classes.
 
@@ -9,7 +9,7 @@ This method is used for creating an instance of a `ClassTemplate` and giving it 
 - $name (string, required)
 
 #### Return type
-`Shomisha\Stubless\Templates\ClassTemplate`
+`Shomisha\Stubless\DeclarativeCode\ClassTemplate`
 
 
 ## `setName($name)`
@@ -72,17 +72,17 @@ string|null
 This method can be used for setting the imports the generated file containing the class should have. It can also be used for retrieving the imports the class template contains.
 
 #### Arguments
-- $imports (`Shomisha\Stubless\Templates\UseStatement[]`, optional)
+- $imports (`Shomisha\Stubless\DeclarativeCode\UseStatement[]`, optional)
 
 #### Return Type
-self|`Shomisha\Stubless\Templates\UseStatement[]`
+self|`Shomisha\Stubless\DeclarativeCode\UseStatement[]`
 
 
 ## `addImport($import)`
 Adds an import to the array of imports the generated class should contain.
 
 #### Arguments
-- $import (`Shomisha\Stubless\Templates\UseStatement`, required)
+- $import (`Shomisha\Stubless\DeclarativeCode\UseStatement`, required)
 
 #### Return Type
 self
@@ -102,7 +102,7 @@ self
 Overrides all the existing imports on the class to be generated.
 
 #### Arguments
-- $imports (`Shomisha\Stubless\Templates\UseStatement[]`, required)
+- $imports (`Shomisha\Stubless\DeclarativeCode\UseStatement[]`, required)
 
 #### Return Type
 self
@@ -115,7 +115,7 @@ Returns all the imports the generated class will contain.
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\UseStatement[]`
+`Shomisha\Stubless\DeclarativeCode\UseStatement[]`
 
 
 ***
@@ -328,17 +328,17 @@ string[]
 This method can be used for setting constants that the generated class should contain. It can also be used for retrieving the constants, should no argument be provided.
 
 #### Arguments
-- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, optional)
+- $constants (`Shomisha\Stubless\DeclarativeCode\ClassConstant[]`, optional)
 
 #### Return Type
-- self|`Shomisha\Stubless\Templates\ClassConstant[]`
+- self|`Shomisha\Stubless\DeclarativeCode\ClassConstant[]`
 
 
 ## `addConstant($constant)`
 Adds a constant to the array of constants the generated class should contain.
 
 #### Arguments
-- $constant (`Shomisha\Stubless\Templates\ClassConstant`, required)
+- $constant (`Shomisha\Stubless\DeclarativeCode\ClassConstant`, required)
 
 #### Return Type
 self
@@ -358,7 +358,7 @@ self
 Overrides all the constants the generated class should contain.
 
 #### Arguments
-- $constants (`Shomisha\Stubless\Templates\ClassConstant[]`, required)
+- $constants (`Shomisha\Stubless\DeclarativeCode\ClassConstant[]`, required)
 
 #### Return Type
 self
@@ -371,7 +371,7 @@ Return all the constants the generated class will contain.
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\ClassConstant[]`
+`Shomisha\Stubless\DeclarativeCode\ClassConstant[]`
 
 
 ***
@@ -381,17 +381,17 @@ None
 This method can be used for setting properties that the generated class should contain. It can also be used for retrieving the properties, should no argument be provided.
 
 #### Arguments
-- $properties (`Shomisha\Stubless\Templates\ClassProperty[]`, optional)
+- $properties (`Shomisha\Stubless\DeclarativeCode\ClassProperty[]`, optional)
 
 #### Return Type
-self|`Shomisha\Stubless\Templates\ClassProperty[]`
+self|`Shomisha\Stubless\DeclarativeCode\ClassProperty[]`
 
 
 ## `addProperty($property)`
 Adds a property to the array of properties the generated class should contain.
 
 #### Arguments
-- $property (`Shomisha\Stubless\Templates\ClassProperty`, required)
+- $property (`Shomisha\Stubless\DeclarativeCode\ClassProperty`, required)
 
 #### Return Type
 self
@@ -411,7 +411,7 @@ self
 Overrides all the properties the generated class should contain. This does not affect the existing import statements on the class in any way.
 
 #### Arguments
-- $properties (`Shomisha\Stubless\Templates\ClassProperty[]`, required)
+- $properties (`Shomisha\Stubless\DeclarativeCode\ClassProperty[]`, required)
 
 #### Return Type
 self
@@ -424,7 +424,7 @@ Returns all the properties that the generated class should contain.
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\ClassProperty[]`
+`Shomisha\Stubless\DeclarativeCode\ClassProperty[]`
 
 
 ***
@@ -434,18 +434,18 @@ None
 This method can be used for setting methods that the generated class should contain. It can also be used for retrieving the methods, should no argument be provided.
 
 #### Arguments
-- $methods (`Shomisha\Stubless\Templates\ClassMethod[]`, optional)
+- $methods (`Shomisha\Stubless\DeclarativeCode\ClassMethod[]`, optional)
 
 
 #### Return Type
-self|`Shomisha\Stubless\Templates\ClassMethod[]`
+self|`Shomisha\Stubless\DeclarativeCode\ClassMethod[]`
 
 
 ## `addMethod($method)`
 Adds a method to the array of methods the generated class should contain.
 
 #### Arguments
-- $method (`Shomisha\Stubless\Templates\ClassMethod`, required)
+- $method (`Shomisha\Stubless\DeclarativeCode\ClassMethod`, required)
 
 #### Return Type
 self
@@ -465,7 +465,7 @@ self
 Overrides the methods that the generated class should contain. This does not affect the existing import statements on the class template in any way.
 
 #### Arguments
-- $methods (`Shomisha\Stubless\Templates\ClassMethod[]`, required)
+- $methods (`Shomisha\Stubless\DeclarativeCode\ClassMethod[]`, required)
 
 #### Return Type
 self
@@ -478,4 +478,4 @@ Returns all the methods the generated class should contain.
 None
 
 #### Return Type
-`Shomisha\Stubless\Templates\ClassMethod[]`
+`Shomisha\Stubless\DeclarativeCode\ClassMethod[]`
