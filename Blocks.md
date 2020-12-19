@@ -1,7 +1,5 @@
 # Abstraction
 
-**DISCLAIMER:** This document is a work in progress. It may also link to some documents that are not yet created.
-
 Blocks are used for specifying imperative code to be generated. What this means is that Blocks are basically used for specifying function/method bodies and other parts of PHP source code that are not class and function definitions. A piece of PHP source code that contains multiple lines can be mapped to a single instance of `Shomisha\Stubless\ImperativeCode\Block`, which would in turn contain multiple instances of the `Shomisha\Stubless\Abstracitons\ImperativeCode` that serve as code pieces, each presenting a more granular part of that block of PHP code.
 
 Consider this example:
