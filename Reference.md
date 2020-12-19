@@ -54,4 +54,5 @@ All of the `Value` classes are located in the `Shomisha\Stubless\Values` namespa
 
 Class|Description|Reference
 ---|---|---
+`AssignableValue`|This class is an abstraction for all PHP code elements that can serve as assignable or returnable values.|[Reference](https://github.com/shomisha/stubless/wiki/AssignableValue-Reference)
 `Value`|This class is an abstraction used for classes that generate primary PHP values (integers, floats, strings, booleans and arrays).|[Reference](https://github.com/shomisha/stubless/wiki/Value-Reference)
