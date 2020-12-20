@@ -46,6 +46,14 @@ Class|Description|Reference
 `StaticReference`|This class is used for generating PHP code that contains the `static` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/StaticReference-Reference)
 `SelfReference`|This class is used for generating PHP code that contains the `self` keyword.|[Reference](https://github.com/shomisha/stubless/wiki/SelfReference-Reference)
 
+# Comparison reference
+
+All of the `Comparison` classes are located in the `Shomisha\Stubless\Comparisons` namespace.
+
+Class|Description|Reference
+---|---|---
+`Comparison`|This class is an abstraction used for classes that generate PHP code that compare two or more values.|[Reference](https://github.com/shomisha/stubless/wiki/Comparison-Reference)
+
 # Value reference
 
 All of the `Value` classes are located in the `Shomisha\Stubless\Values` namespace.
