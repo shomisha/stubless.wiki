@@ -30,6 +30,17 @@ none
 `Shomisha\Stubless\References\This`
 
 
+## `arrayFetch($array, $key)`
+Creates an instance of the `ArrayKeyReference` reference class.
+
+#### Arguments
+- $array (`Shomisha\Stubless\Contracts\Arrayable`, required)
+- $key (`Shomisha\Stubless\Values\AssignableValue`|mixed, required)
+
+#### Return Type
+`Shomisha\Stubless\References\ArrayKeyReference`
+
+
 ## `public static function objectProperty($variable, $property)`
 Creates an instance of the `ObjectProperty` reference class.
 
