@@ -32,6 +32,18 @@ Block|Description|Reference
 `InvokeStaticMethodBlock`|This class is used for generating PHP code that contains a class static method invocation.|[Reference](https://github.com/shomisha/stubless/wiki/InvokeStaticMethodBlock-Reference)
 `ReturnBlock`|This class is used for generating PHP code that is used to return a value from a function/method.|[Reference](https://github.com/shomisha/stubless/wiki/ReturnBlock-Reference)
 
+## Control block reference
+
+All of the control block classes are located in the `Shomisha\Stubless\ImperativeCode\ControlBlocks` namespace.
+
+Block|Description|Reference
+---|---|---
+`IfBlock`|This class is used for generating PHP code that contains an if/elseif/else statement.|[Reference](https://github.com/shomisha/stubless/wiki/IfBlock-Reference)
+`WhileBlock`|This class is used for generating PHP code that contains a while loop.|[Reference](https://github.com/shomisha/stubless/wiki/WhileBlock-Reference)
+`DoWhileBlock`|This class is used for generating PHP code that contains a do-while loop.|[Reference](https://github.com/shomisha/stubless/wiki/DoWhileBlock-Reference)
+`ForeachBlock`|This class is used for generating PHP code that contains a foreach loop.|[Reference](https://github.com/shomisha/stubless/wiki/ForeachBlock-Reference)
+
+
 
 # `Shomisha\Stubless\References\Reference` reference
 
