@@ -1,5 +1,7 @@
 # Stubless
 
+## Note: PHP 8.0 support is introduced in version 1.4.1
+
 Stubless is a package for generating PHP source code using a readable, fluent, object-oriented API, and without the usage of any stubs. 
 It is ideal for generator commands and takes away the need for manipulating strings when programmatically generating PHP code.
 
